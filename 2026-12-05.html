@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-iQBR5nBRF9dz3auRkOdRR6ATEjitTwR31FJydXqzY80='; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex,nofollow"><title>Sports recap · Nov 28 – Dec 4</title><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-PsF13EB0DOvtoWmO8+YWBKLMAceBGvwmyn0/c0/5xRI='; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex,nofollow"><title>Sports recap · Nov 28 – Dec 4</title><style>
 :root{color-scheme:dark;--disp:"Avenir Next Condensed","Arial Narrow",sans-serif;
 --num:"DIN Alternate","Avenir Next Condensed",-apple-system,"Helvetica Neue",Arial,sans-serif;--ac:#ff5b1f}
 *{box-sizing:border-box}
@@ -342,6 +342,7 @@ clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%)}
     var c = e.target.closest && e.target.closest(".clip");
     if (!c) return;
     e.preventDefault();
+    layout();                                     // a tap right after a swipe: find the middle clip now
     if (c !== on) { c.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "nearest", inline: "center" }); return; }
     if (c.querySelector("iframe")) return;
     var f = document.createElement("iframe");
